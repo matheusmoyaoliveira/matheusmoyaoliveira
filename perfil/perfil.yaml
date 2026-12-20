@@ -1,0 +1,54 @@
+# Dados PÚBLICOS do perfil do GitHub.
+# Fonte: career-vault/curriculo/mestre.yaml (só a parte pública).
+# Nunca coloque aqui: telefone, endereço, documentos ou nomes de clientes de ex-empregadores.
+# Mudou algo aqui? Rode o main.py e os SVGs são gerados de novo.
+
+pessoa:
+  nome: "Matheus Moya de Oliveira"
+  usuario_github: "matheusmoyaoliveira"
+  cargo: "Desenvolvedor Back-End Júnior"
+  cidade: "São Paulo"
+  disponivel: true
+  formacao: "Análise e Desenvolvimento de Sistemas · FIAP · concluída 12/2026"
+  resumo:                      # as 2 linhas que o agente "responde" na seção 01
+    - "Back-end júnior: APIs REST em Python e Java,"
+    - "bancos SQL, testes automatizados e integração com IA."
+
+stack:                         # as camadas da rede neural da seção 02
+  linguagens: ["Python", "Java", "SQL"]
+  ferramentas: ["FastAPI", "Spring", "pytest", "Docker"]
+  entregas: ["APIs REST", "Visão comp.", "LLMs"]
+  saida: "contratar()"
+
+projetos:                      # seção 03; "grupo" = nuvem de pontos do projeto; "apelido" = nome curto que o agente lista
+  - nome: "SampaTech"
+    apelido: "sampatech"
+    descricao: "Visão computacional em Python (FastAPI, YOLOv8, LLM de visão) para câmeras urbanas"
+    stack: ["Python", "FastAPI", "C#", "Azure"]
+    grupo: "ia"
+    url: "https://github.com/FIAP-2026-GS2"
+  - nome: "Gateway de Pagamento"
+    apelido: "gateway-pagamento"
+    descricao: "API REST de pagamentos com API Key, idempotência e testes com Testcontainers"
+    stack: ["Java", "Spring Boot", "PostgreSQL"]
+    grupo: "java"
+    url: "https://github.com/matheusmoyaoliveira/gateway-pagamento"
+  - nome: "Conversor de Histórico de Chats de IA"
+    apelido: "llm-history-converter"
+    descricao: "CLI que converte exports do Claude e do ChatGPT em Markdown, com testes automatizados"
+    stack: ["Python", "pytest"]
+    grupo: "python"
+    url: "https://github.com/matheusmoyaoliveira/llm-history-converter"
+
+certificacoes:                 # rodapé
+  - "Introduction to Artificial Intelligence (IBM/Coursera)"
+  - "IBM Generative AI Engineering (Coursera) — em andamento"
+  - "IA Generativa (Alura)"
+  - "Agentic AI (FIAP Nano Courses)"
+  - "Linux Fundamentos (FIAP Nano Courses)"
+  - "Oracle OCI Foundations — em andamento"
+
+links:
+  linkedin: "https://www.linkedin.com/in/matheusmoyaoliveira"
+  email: "matheus.dev.moya@hotmail.com"
+  curriculo: "curriculo/Matheus_Moya_Curriculo.pdf"
