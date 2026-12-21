@@ -1,20 +1,8 @@
 """Testes da seção 01 (agente)."""
 
 import xml.etree.ElementTree as ET
-from pathlib import Path
-
-import pytest
-import yaml
 
 from gerar import agente
-
-PERFIL_YAML = Path(__file__).resolve().parents[1] / "perfil.yaml"
-
-
-@pytest.fixture
-def perfil():
-    with open(PERFIL_YAML, encoding="utf-8") as arquivo:
-        return yaml.safe_load(arquivo)
 
 
 def test_gera_svg_valido(perfil):

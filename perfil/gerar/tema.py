@@ -131,16 +131,37 @@ def janela_terminal(largura, altura, titulo, conteudo):
         f'<circle cx="{24 + i * 20}" cy="{barra / 2}" r="6" fill="{cor}"/>'
         for i, cor in enumerate((CORES["vermelho"], CORES["amarelo"], CORES["verde"]))
     )
+    return cartao(
+        largura,
+        altura,
+        f'<line x1="1" y1="{barra}" x2="{largura - 1}" y2="{barra}" stroke="{CORES["borda"]}"/>'
+        f"{bolinhas}"
+        f'<text x="{largura / 2}" y="{barra / 2 + 5}" text-anchor="middle" '
+        f'font-family="{FONTE_MONO}" font-size="13" fill="{CORES["cinza"]}">'
+        f"{escape(titulo, quote=False)}</text>"
+        f"{conteudo}",
+    )
+
+
+def cartao(largura, altura, conteudo):
+    """SVG COMPLETO: fundo escuro + painel com borda arredondada + `conteudo`.
+
+    É a "moldura" comum de todas as seções (o terminal também usa).
+    """
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {largura} {altura}" '
         f'width="{largura}" height="{altura}">'
         f'<rect width="{largura}" height="{altura}" fill="{CORES["fundo"]}"/>'
         f'<rect x="1" y="1" width="{largura - 2}" height="{altura - 2}" rx="10" '
         f'fill="{CORES["painel"]}" stroke="{CORES["borda"]}"/>'
-        f'<line x1="1" y1="{barra}" x2="{largura - 1}" y2="{barra}" stroke="{CORES["borda"]}"/>'
-        f"{bolinhas}"
-        f'<text x="{largura / 2}" y="{barra / 2 + 5}" text-anchor="middle" '
-        f'font-family="{FONTE_MONO}" font-size="13" fill="{CORES["cinza"]}">'
-        f"{escape(titulo, quote=False)}</text>"
         f"{conteudo}</svg>"
+    )
+
+
+def titulo_secao(numero, texto, x=28, y=40):
+    """Título no padrão "02 / Minha stack…": número em ciano, texto claro."""
+    return (
+        f'<text x="{x}" y="{y}" font-family="{FONTE_TITULO}" font-size="18" '
+        f'font-weight="600" fill="{CORES["texto"]}">'
+        f'<tspan fill="{CORES["ciano"]}">{numero} /</tspan> {escape(texto, quote=False)}</text>'
     )
