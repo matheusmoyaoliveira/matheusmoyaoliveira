@@ -14,12 +14,13 @@ sys.path.insert(0, str(PERFIL))
 
 import yaml  # noqa: E402
 
-from gerar import agente, rede  # noqa: E402
+from gerar import agente, embeddings, rede  # noqa: E402
 
 # nome do arquivo de saída -> módulo que sabe gerar aquela seção
 SECOES = {
     "agente": agente,
     "rede": rede,
+    "embeddings": embeddings,
 }
 
 
