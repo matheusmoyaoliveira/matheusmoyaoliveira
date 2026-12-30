@@ -15,3 +15,7 @@
   <a href="https://github.com/matheusmoyaoliveira/gateway-pagamento">Gateway de Pagamento</a> ·
   <a href="https://github.com/matheusmoyaoliveira/llm-history-converter">Conversor de Histórico de Chats de IA</a>
 </p>
+
+<p align="center">
+  <img src="perfil/svg/pipeline.svg" alt="Pipeline CI/CD animado: checkout, build (Python e Java), test (pytest e JUnit), train (modelo de IA) e deploy (Azure), com um painel de logs" width="100%">
+</p>
