@@ -19,3 +19,7 @@
 <p align="center">
   <img src="perfil/svg/pipeline.svg" alt="Pipeline CI/CD animado: checkout, build (Python e Java), test (pytest e JUnit), train (modelo de IA) e deploy (Azure), com um painel de logs" width="100%">
 </p>
+
+<p align="center">
+  <img src="perfil/svg/git_grafo.svg" alt="Grafo do Git animado com os commits, as branches e os merges mais recentes, gerado a partir do histórico real no GitHub" width="100%">
+</p>
