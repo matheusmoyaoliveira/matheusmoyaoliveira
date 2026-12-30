@@ -40,6 +40,23 @@ projetos:                      # seção 03; "grupo" = nuvem de pontos do projet
     grupo: "python"
     url: "https://github.com/matheusmoyaoliveira/llm-history-converter"
 
+pipeline:                      # seção 04; "log" é a linha digitada enquanto a etapa roda
+  - nome: "checkout"
+    detalhe: "branch + PR"
+    log: "uma branch por feature, PR para a develop"
+  - nome: "build"
+    detalhe: "Python · Java"
+    log: "código em camadas, ambiente em Docker"
+  - nome: "test"
+    detalhe: "pytest · JUnit"
+    log: "testes unitários e de integração"
+  - nome: "train"
+    detalhe: "modelo de IA"
+    log: "LLMs e visão computacional com Python"
+  - nome: "deploy"
+    detalhe: "Azure"
+    log: "publicação automática pelo Azure DevOps"
+
 certificacoes:                 # rodapé
   - "Introduction to Artificial Intelligence (IBM/Coursera)"
   - "IBM Generative AI Engineering (Coursera) — em andamento"
