@@ -23,3 +23,28 @@
 <p align="center">
   <img src="perfil/svg/git_grafo.svg" alt="Grafo do Git animado com os commits, as branches e os merges mais recentes, gerado a partir do histórico real no GitHub" width="100%">
 </p>
+
+<h3 align="center">Certificações e cursos</h3>
+
+<p align="center">
+  Introduction to Artificial Intelligence (IBM/Coursera) ·
+  IBM Generative AI Engineering (Coursera) — em andamento<br>
+  IA Generativa (Alura) ·
+  Agentic AI (FIAP Nano Courses) ·
+  Linux Fundamentos (FIAP Nano Courses)<br>
+  Oracle OCI Foundations — em andamento
+</p>
+
+<p align="center">
+  Análise e Desenvolvimento de Sistemas · FIAP · concluída 12/2026
+</p>
+
+<p align="center">
+  <a href="curriculo/Matheus_Moya_Curriculo.pdf"><b>📄 Baixar currículo</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/matheusmoyaoliveira"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:matheus.dev.moya@hotmail.com"><b>E-mail</b></a>
+</p>
+
+<p align="center">
+  <sub><a href="perfil/README.md">Como este perfil é gerado</a></sub>
+</p>
