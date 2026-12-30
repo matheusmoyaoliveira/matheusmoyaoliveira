@@ -1,0 +1,49 @@
+name: Atualiza o grafo do Git
+
+on:
+  schedule:
+    - cron: "17 9 * * *"      # todo dia às 09:17 UTC = 06:17 em São Paulo
+  workflow_dispatch:          # botão "Run workflow", para rodar na hora
+
+permissions:
+  contents: write             # o mínimo para fazer o commit do SVG; o resto fica bloqueado
+
+concurrency:
+  group: grafo-do-git         # nunca duas execuções ao mesmo tempo
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Baixa o repositório
+        uses: actions/checkout@v7
+
+      - name: Instala o Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Instala as dependências
+        run: pip install -r requirements.txt
+
+      - name: Roda os testes
+        run: python -m pytest -q
+
+      - name: Gera o grafo com os commits reais
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python perfil/gerar/main.py git_grafo
+
+      - name: Faz commit só se a imagem mudou
+        run: |
+          git add perfil/svg/git_grafo.svg
+          if git diff --cached --quiet; then
+            echo "Nada mudou, sem commit."
+            exit 0
+          fi
+          git config user.name "matheusmoyaoliveira"
+          git config user.email "matheus.dev.moya@hotmail.com"
+          git commit -m "chore: atualiza grafo do git"
+          git push
